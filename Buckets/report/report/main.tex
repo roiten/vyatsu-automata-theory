@@ -1,0 +1,149 @@
+\documentclass[oneside,a4paper,14pt]{extarticle}
+\usepackage{iftex}
+\ifXeTeX
+  \usepackage{fontspec}
+  \IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{FreeSerif}}
+  \usepackage{polyglossia}
+  \setmainlanguage{russian}
+\else
+  \usepackage[T2A]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage[russian]{babel}
+\fi
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage[left=2.5cm,right=1.5cm,top=2cm,bottom=2cm]{geometry}
+\DeclareCaptionLabelSeparator*{emdash}{~--- }
+\captionsetup[figure]{labelsep=emdash,font=onehalfspacing,position=bottom}
+\renewcommand\baselinestretch{1.33}\normalsize
+\setlength{\parindent}{1.25cm}
+\addto\captionsrussian{\renewcommand{\figurename}{Рисунок}}
+\usepackage{enumitem}\setlist{nosep,leftmargin=1.75cm}
+\usepackage{indentfirst}
+\usepackage{titlesec}
+\titleformat{\section}{\normalsize\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{1em}{}
+
+\begin{document}
+\newpage\thispagestyle{empty}
+\begin{center}
+МИНИСТЕРСТВО НАУКИ И ВЫСШЕГО ОБРАЗОВАНИЯ\\
+РОССИЙСКОЙ ФЕДЕРАЦИИ\\
+ФЕДЕРАЛЬНОЕ ГОСУДАРСТВЕННОЕ БЮДЖЕТНОЕ
+ОБРАЗОВАТЕЛЬНОЕ УЧРЕЖДЕНИЕ\\ ВЫСШЕГО ОБРАЗОВАНИЯ\\
+«ВЯТСКИЙ ГОСУДАРСТВЕННЫЙ УНИВЕРСИТЕТ»\\
+Институт математики и информационных систем\\
+Факультет автоматики и вычислительной техники\\
+Кафедра электронных вычислительных машин
+\end{center}
+\vspace{20mm}
+\begin{center}
+Отчёт по лабораторной работе №1\\
+по дисциплине\\
+«Теория автоматов»\\
+«Синтез и программная реализация автомата»
+\end{center}
+\vspace{48mm}
+
+Выполнил студент гр. ИВТб-2303-06-00 \hfill \rule[-0,5mm]{25mm}{0.15mm}\,/Перевозчиков Д.А./
+
+Проверил преподаватель \hfill \rule[-0,5mm]{25mm}{0.15mm}\,/Мельцов В.Ю./
+
+\vfill
+\begin{center}
+Киров\\
+2026
+\end{center}
+\newpage
+
+\section{Цель}
+Получить навыки синтеза автомата по словесному описанию, разработки схемы алгоритма его работы и программной реализации спроектированного автомата на примере игры «Вёдра».
+
+\section{Задание}
+Разработать схему алгоритма работы автомата по заданию преподавателя и программно реализовать его.
+
+Автомат в данной работе представляет собой игру «Вёдра», состояние которой (наполненность вёдер) меняется на каждом такте по заданным правилам.
+
+
+
+\subsection*{Задачи лабораторной работы}
+\begin{enumerate}
+\item Разработать схему алгоритма работы автомата.
+\item Программно реализовать автомат в виде оконного приложения.
+\item Проверить работу программы и оформить отчёт.
+\end{enumerate}
+
+\subsection*{Функциональные требования}
+\begin{enumerate}
+\item Отображение 10 вёдер объёмом 10 литров с индикацией текущей наполненности каждого.
+\item Автоматическое наполнение случайных вёдер с настраиваемой скоростью; управление кнопками «Старт», «Пауза», «Выход».
+\item Настройка вероятности срабатывания аварийной лампочки (0--100\,\%), при которой из случайного неполного ведра выливается 1 литр.
+\item Настройка наполненности и цветов вёдер, сохранение и загрузка состояния, уведомление об окончании игры.
+\end{enumerate}
+\newpage
+
+\section{Схема алгоритма}
+\begin{figure}[H]
+\centering
+\includegraphics[height=0.9\textheight,keepaspectratio]{img/flowchart.png}
+\caption{Схема алгоритма работы автомата «Вёдра»}
+\end{figure}
+\newpage
+
+\section{Результат работы программы}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\linewidth]{img/main.png}
+\caption{Главное окно программы с игровым полем}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.5\linewidth]{img/file.png}
+\caption{Меню «Файл»}
+\end{figure}
+\newpage
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.48\linewidth}\centering
+\includegraphics[width=\linewidth]{img/settings.png}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.40\linewidth}\centering
+\includegraphics[width=\linewidth]{img/info.png}
+\end{subfigure}
+\caption{Меню «Настройки» (слева) и меню «Сведения» (справа)}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.40\linewidth}\centering
+\includegraphics[width=\linewidth]{img/volume.png}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.40\linewidth}\centering
+\includegraphics[width=\linewidth]{img/color.png}
+\end{subfigure}
+\caption{Окна настройки наполненности (слева) и цветов (справа) вёдер}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.48\linewidth}\centering
+\includegraphics[width=\linewidth]{img/about.png}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.42\linewidth}\centering
+\includegraphics[width=\linewidth]{img/author.png}
+\end{subfigure}
+\caption{Окна «О программе» (слева) и «Об авторе» (справа)}
+\end{figure}
+\newpage
+
+\section*{Вывод}
+
+В ходе лабораторной работы была разработана схема алгоритма работы автомата для игры «Вёдра». На каждом шаге случайно выбирается ведро для наполнения, заполненные вёдра исключаются из дальнейшего выбора, а срабатывание аварийной лампочки определяется заданной вероятностью. По схеме было реализовано оконное приложение с настройкой скорости, вероятности, наполненности и цветов вёдер, а также с сохранением и загрузкой состояния. Благодаря работе, получилось связать формальное описание алгоритма с его программной реализацией и закрепить понятия состояния, перехода и условия окончания работы автомата.
+\end{document}

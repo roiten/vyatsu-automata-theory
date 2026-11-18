@@ -1,0 +1,451 @@
+<mxfile host="app.diagrams.net" agent="Python" pages="3">
+  <diagram id="page-mod1" name="1. Инициализация и старт (НР &lt;= 3)">
+    <mxGraphModel dx="1178" dy="649" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="m1_e9" edge="1" parent="1" source="m1_HP3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" value="Нет">
+          <mxGeometry relative="1" x="-1" y="-20" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="390" y="532" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m1_e7" edge="1" parent="1" source="m1_HP2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m1_HP3" value="Нет">
+          <mxGeometry relative="1" x="-1" y="-20" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m1_e5" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" value="Нет">
+          <mxGeometry relative="1" x="-1" y="-20" as="geometry">
+            <mxPoint y="-1" as="offset" />
+            <mxPoint x="390" y="311" as="sourcePoint" />
+            <mxPoint x="390" y="341" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m1_NoteInit" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="160" width="55" x="460" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_Start" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;fontStyle=1;" value="Начало" vertex="1">
+          <mxGeometry height="40" width="160" x="310" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_Init" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Н.У." vertex="1">
+          <mxGeometry height="40" width="160" x="310" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_Legend" parent="1" style="text;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;МХ - мой ход&lt;/div&gt;&lt;div&gt;ХС - ход соперника&lt;/div&gt;&lt;div&gt;СХС - следующий ход соперника&lt;/div&gt;&lt;div&gt;КХ - контрход&lt;/div&gt;&lt;div&gt;НР - номер раунда (НР = 1)&lt;/div&gt;&lt;div&gt;РЕЗ - исход прошлой игры игры (В – выиграна, Н – ничья, П – поражение)&lt;/div&gt;&lt;div&gt;ИСТ - история (таблица 4)&lt;/div&gt;&lt;div&gt;СП - счётчик поражений (СП = 0)&lt;/div&gt;&lt;div&gt;СН - счётчик ничьих (СН = 0)&lt;/div&gt;&lt;div&gt;С - стратегия (С = 0)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="430" x="500" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_Server" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Ответ сервера" vertex="1">
+          <mxGeometry height="40" width="160" x="310" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_HP1" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="НР = 1?" vertex="1">
+          <mxGeometry height="60" width="160" x="310" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_Move1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="МХ := Камень" vertex="1">
+          <mxGeometry height="40" width="160" x="515" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_HP2" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="НР = 2?" vertex="1">
+          <mxGeometry height="60" width="160" x="310" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_Move2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="МХ := Ножницы" vertex="1">
+          <mxGeometry height="40" width="160" x="515" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_HP3" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="НР = 3?" vertex="1">
+          <mxGeometry height="60" width="160" x="310" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_Move3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="МХ := Бумага" vertex="1">
+          <mxGeometry height="40" width="160" x="515" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_Inc" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Инкремент НР" vertex="1">
+          <mxGeometry height="40" width="160" x="515" y="532" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_Send" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Отправить МХ на сервер" vertex="1">
+          <mxGeometry height="40" width="160" x="515" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_End" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;fontStyle=1;" value="Конец" vertex="1">
+          <mxGeometry height="40" width="160" x="515" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_e1" edge="1" parent="1" source="m1_Start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m1_Init">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_e2" edge="1" parent="1" source="m1_Init" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m1_Server">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_e3" edge="1" parent="1" source="m1_Server" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m1_HP1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_e4" edge="1" parent="1" source="m1_HP1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m1_Move1" value="Да">
+          <mxGeometry relative="1" x="-1" y="10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m1_e6" edge="1" parent="1" source="m1_HP2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m1_Move2" value="Да">
+          <mxGeometry relative="1" x="-1" y="10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m1_e8" edge="1" parent="1" source="m1_HP3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m1_Move3" value="Да">
+          <mxGeometry relative="1" x="-1" y="10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m1_e10" edge="1" parent="1" source="m1_Move1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=1;entryY=0.5;" target="m1_Inc">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="700" y="280" />
+              <mxPoint x="700" y="552" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m1_e11" edge="1" parent="1" source="m1_Move2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=1;entryY=0.5;" target="m1_Inc">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="700" y="370" />
+              <mxPoint x="700" y="552" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m1_e12" edge="1" parent="1" source="m1_Move3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m1_Inc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_e13" edge="1" parent="1" source="m1_Inc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m1_Send">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_e14" edge="1" parent="1" source="m1_Send" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m1_End">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="teceV9Z7BGIKdkxXQNNl-3" parent="1" style="strokeWidth=1;html=1;shape=mxgraph.flowchart.start_2;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="A" vertex="1">
+          <mxGeometry height="60" width="60" x="360" y="532" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page-mod2" name="2. Учёт результатов и стратегия">
+    <mxGraphModel dx="1704" dy="1939" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="m2_e12" edge="1" parent="1" source="m2_CheckCH5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="byGhM5NkwigNVhtT6fhA-2" value="">
+          <mxGeometry relative="1" x="-1" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="665" y="540" />
+              <mxPoint x="460" y="540" />
+            </Array>
+            <mxPoint x="460" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2_e8" edge="1" parent="1" source="m2_CheckTie" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="m2_IncCH" value="Да">
+          <mxGeometry relative="1" x="-1" y="10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2_e4" edge="1" parent="1" source="m2_CheckLose" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m2_CheckTie" value="">
+          <mxGeometry relative="1" x="-0.3333" y="20" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2_NoteRes" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="50" width="40" x="540" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="m2_TextRes" parent="1" style="text;whiteSpace=wrap;html=1;align=left;" value="Внести кортеж (НР, МХ, ХС, РЕЗ) в ИСТ (таблица 5)" vertex="1">
+          <mxGeometry height="30" width="300" x="570" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="m2_CheckLose" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="РЕЗ = П?" vertex="1">
+          <mxGeometry height="60" width="160" x="380" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="m2_IncSP" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Инкремент СП" vertex="1">
+          <mxGeometry height="40" width="160" x="185" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="m2_CheckSP5" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="СП = 5?" vertex="1">
+          <mxGeometry height="60" width="160" x="185" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="m2_CheckTie" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="РЕЗ = Н?" vertex="1">
+          <mxGeometry height="60" width="160" x="380" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="YggpoJFYXePjMdcYuMIy-12" edge="1" parent="1" source="m2_CheckCH5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="YggpoJFYXePjMdcYuMIy-1">
+          <mxGeometry relative="1" x="0.0062" as="geometry" />
+        </mxCell>
+        <mxCell id="m2_CheckCH5" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="СН = 5?" vertex="1">
+          <mxGeometry height="60" width="160" x="585" y="374" as="geometry" />
+        </mxCell>
+        <mxCell id="m2_NoteStrat" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;labelPerimeter=1;flipH=1;" value="" vertex="1">
+          <mxGeometry height="39" width="65" x="120" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="m2_TextStrat" parent="1" style="text;whiteSpace=wrap;html=1;align=left;" value="С = НЕ(C)" vertex="1">
+          <mxGeometry height="29" width="60" x="90" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="m2_e1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="85" as="sourcePoint" />
+            <mxPoint x="460" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2_e2" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m2_CheckLose">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="160" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2_e3" edge="1" parent="1" source="m2_CheckLose" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m2_IncSP" value="Да">
+          <mxGeometry relative="1" x="-1" y="-10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2_e5" edge="1" parent="1" source="m2_IncSP" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m2_CheckSP5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m2_e6" edge="1" parent="1" source="m2_CheckSP5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="YggpoJFYXePjMdcYuMIy-1" value="&lt;font style=&quot;font-size: 12px;&quot; face=&quot;Helvetica&quot;&gt;Да&lt;/font&gt;">
+          <mxGeometry relative="1" x="-0.4286" y="15" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="265" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2_e7" edge="1" parent="1" source="m2_CheckSP5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="byGhM5NkwigNVhtT6fhA-2" value="&lt;font style=&quot;font-size: 12px;&quot; face=&quot;Helvetica&quot;&gt;Нет&lt;/font&gt;">
+          <mxGeometry relative="1" x="-0.9823" y="-10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="170" y="320" />
+              <mxPoint x="170" y="540" />
+              <mxPoint x="460" y="540" />
+            </Array>
+            <mxPoint x="450" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nVlhk9vViBvR2BuJ-iBi-1" edge="1" parent="1" source="UuLc_h1nBfdroHXY8a67-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="v1JP03x74fQP6sdY9YZd-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UuLc_h1nBfdroHXY8a67-1" parent="1" style="strokeWidth=1;html=1;shape=mxgraph.flowchart.start_2;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="A" vertex="1">
+          <mxGeometry height="60" width="60" x="430" y="-40" as="geometry" />
+        </mxCell>
+        <mxCell id="byGhM5NkwigNVhtT6fhA-2" parent="1" style="strokeWidth=1;html=1;shape=mxgraph.flowchart.start_2;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="B" vertex="1">
+          <mxGeometry height="60" width="60" x="430" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="v1JP03x74fQP6sdY9YZd-1" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Определение РЕЗ" vertex="1">
+          <mxGeometry height="40" width="160" x="380" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="v1JP03x74fQP6sdY9YZd-2" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Обновить ИСТ" vertex="1">
+          <mxGeometry height="40" width="160" x="380" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="nVlhk9vViBvR2BuJ-iBi-2" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="80" width="40" x="540" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="nVlhk9vViBvR2BuJ-iBi-3" parent="1" style="text;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;1. По МХ и КС из ИСТ (таблица 5) определить РЕЗ (таблица 4)&lt;/div&gt;&lt;div&gt;2. Вернуть РЕЗ&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="360" x="570" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="YggpoJFYXePjMdcYuMIy-13" edge="1" parent="1" source="YggpoJFYXePjMdcYuMIy-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="YggpoJFYXePjMdcYuMIy-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YggpoJFYXePjMdcYuMIy-1" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Сменить стратегию" vertex="1">
+          <mxGeometry height="39" width="160" x="185" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="YggpoJFYXePjMdcYuMIy-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Сброс СП и СН" vertex="1">
+          <mxGeometry height="40" width="160" x="190" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="YggpoJFYXePjMdcYuMIy-4" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1;" target="m2_IncCH" value="">
+          <mxGeometry relative="1" x="-0.1126" as="geometry">
+            <Array as="points" />
+            <mxPoint x="655" y="340" as="sourcePoint" />
+            <mxPoint x="460" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YggpoJFYXePjMdcYuMIy-5" edge="1" parent="1" source="m2_IncCH" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="m2_CheckCH5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m2_IncCH" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Инкремент СН" vertex="1">
+          <mxGeometry height="40" width="160" x="585" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="YggpoJFYXePjMdcYuMIy-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font face=&quot;Helvetica&quot;&gt;Да&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="560" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="YggpoJFYXePjMdcYuMIy-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font face=&quot;Helvetica&quot;&gt;Нет&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="650" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="YggpoJFYXePjMdcYuMIy-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font face=&quot;Helvetica&quot;&gt;Нет&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="30" x="420" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="YggpoJFYXePjMdcYuMIy-11" edge="1" parent="1" source="YggpoJFYXePjMdcYuMIy-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="byGhM5NkwigNVhtT6fhA-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="270" y="540" />
+              <mxPoint x="460" y="540" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YggpoJFYXePjMdcYuMIy-14" edge="1" parent="1" source="m2_CheckTie" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="byGhM5NkwigNVhtT6fhA-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6ArQSErATjp81UkrY6I9-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Нет" vertex="1">
+          <mxGeometry height="30" width="60" x="450" y="250" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page-mod3" name="3. Выбор МХ (Паттерн и Цикл)">
+    <mxGraphModel dx="1504" dy="829" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="m3_e13" edge="1" parent="1" source="m3_Fig" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m3_Pap" value="Ножницы">
+          <mxGeometry relative="1" x="-1" y="-35" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3_NoteFind" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="70" width="40" x="452" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="m3_e10" edge="1" parent="1" source="m3_LastW" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="m3_Fig" value="Нет">
+          <mxGeometry relative="1" x="-1" y="-15" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="635" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3_NoteKX" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;labelPerimeter=1;flipH=1;" value="" vertex="1">
+          <mxGeometry height="60" width="40" x="257" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="m3_NotePred" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;labelPerimeter=1;flipH=1;" value="" vertex="1">
+          <mxGeometry height="60" width="40" x="257" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="m3_e3" edge="1" parent="1" source="m3_PatFound" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" value="Нет">
+          <mxGeometry relative="1" x="-0.5" y="-15" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="375" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3_TextFind" parent="1" style="text;whiteSpace=wrap;html=1;align=left;" value="1. По двум последним ХС из ИСТ искать совпадающие вхождения в ИСТ&lt;br&gt;2. Если нашли, вернуть НР последнего совпадения, иначе вернуть 0" vertex="1">
+          <mxGeometry height="40" width="455" x="481" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="m3_PatFound" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="НР паттерна = 0?" vertex="1">
+          <mxGeometry height="60" width="160" x="295" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="m3_TextPred" parent="1" style="text;whiteSpace=wrap;html=1;align=left;" value="1. Найти паттерн ХС после&lt;br&gt;&amp;nbsp; &amp;nbsp; совпадения в ИСТ&lt;br&gt;2. Вернуть результат" vertex="1">
+          <mxGeometry height="60" width="180" x="112" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="m3_GetKX" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Определить КХ" vertex="1">
+          <mxGeometry height="40" width="160" x="295" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="m3_TextKX" parent="1" style="text;whiteSpace=wrap;html=1;align=left;" value="1. Определить КХ по таблице&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; стратегий (табл.1 или табл. 2)&lt;br&gt;2. Вернуть значение КХ" vertex="1">
+          <mxGeometry height="40" width="225" x="89.5" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="m3_SetMX1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="МХ = КХ" vertex="1">
+          <mxGeometry height="40" width="160" x="295" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="m3_LastW" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Последний РЕЗ = В?" vertex="1">
+          <mxGeometry height="60" width="160" x="555" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="m3_Keep" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Сохранить МХ" vertex="1">
+          <mxGeometry height="40" width="160" x="790" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="m3_Fig" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Текущий МХ?" vertex="1">
+          <mxGeometry height="60" width="160" x="555" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="m3_Scis" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="МХ := Ножницы" vertex="1">
+          <mxGeometry height="35" width="160" x="430" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="m3_Pap" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="МХ := Бумага" vertex="1">
+          <mxGeometry height="35" width="160" x="610" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="m3_Rock" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="МХ := Камень" vertex="1">
+          <mxGeometry height="35" width="160" x="790" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="m3_IncHP" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Инкремент НР" vertex="1">
+          <mxGeometry height="40" width="160" x="295" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="m3_Send" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Отправить МХ на сервер" vertex="1">
+          <mxGeometry height="40" width="160" x="295" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="m3_End" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;fontStyle=1;" value="Конец" vertex="1">
+          <mxGeometry height="40" width="160" x="295" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="m3_e1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="375" y="70" as="sourcePoint" />
+            <mxPoint x="375" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3_e2" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m3_PatFound">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="375" y="140.0000000000001" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3_e4" edge="1" parent="1" source="m3_PatFound" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="m3_LastW" value="Да">
+          <mxGeometry relative="1" x="-0.9583" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="555" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3_e5" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m3_GetKX">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="375" y="320" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3_e6" edge="1" parent="1" source="m3_GetKX" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m3_SetMX1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m3_e7" edge="1" parent="1" source="m3_SetMX1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m3_IncHP">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m3_e9" edge="1" parent="1" source="m3_LastW" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m3_Keep" value="Да">
+          <mxGeometry relative="1" x="-0.8667" y="10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3_e12" edge="1" parent="1" source="m3_Fig" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m3_Scis" value="Камень">
+          <mxGeometry relative="1" x="-0.7143" y="-10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="510" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3_e14" edge="1" parent="1" source="m3_Fig" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m3_Rock" value="Бумага">
+          <mxGeometry relative="1" x="-0.8947" y="10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3_e15" edge="1" parent="1" source="m3_Scis" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=1;entryY=0.5;" target="m3_IncHP">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="510" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3_e16" edge="1" parent="1" source="m3_Pap" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=1;entryY=0.5;" target="m3_IncHP">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3_e17" edge="1" parent="1" source="m3_Rock" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=1;entryY=0.5;" target="m3_IncHP">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="870" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3_e18" edge="1" parent="1" source="m3_Keep" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=1;entryY=0.5;" target="m3_IncHP">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="970" y="300" />
+              <mxPoint x="970" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3_e19" edge="1" parent="1" source="m3_IncHP" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m3_Send">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m3_e20" edge="1" parent="1" source="m3_Send" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="m3_End">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6aKI2zM51YB92vQpfyCQ-1" parent="1" style="strokeWidth=1;html=1;shape=mxgraph.flowchart.start_2;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="B" vertex="1">
+          <mxGeometry height="60" width="60" x="345" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="1Rc2DxgDQOw0NQNBndh6-1" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Поиск паттерна" vertex="1">
+          <mxGeometry height="40" width="160" x="295" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ShTPwjt_hsdL1uC3FgBV-1" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Прогноз СХС" vertex="1">
+          <mxGeometry height="40" width="160" x="292" y="280" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

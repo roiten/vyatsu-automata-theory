@@ -1,0 +1,48 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{russian}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{Liberation Serif}}
+\usepackage[left=2.5cm,right=2cm,top=2cm,bottom=2cm]{geometry}
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage{indentfirst}
+\setlength{\parindent}{1.25cm}
+\onehalfspacing
+\pagestyle{empty}
+
+\begin{document}
+
+\begin{flushright}
+Перевозчиков Дмитрий, ИВТб-2303-06-00 (подгруппа~2)
+\end{flushright}
+
+\begin{center}
+{\large\bfseries Лабораторная работа 1 (схема алгоритма)}
+\end{center}
+
+\bigskip
+
+\noindent\textbf{Задание:} разработать игру про вёдра.
+
+\noindent\textbf{Правила игры:} есть 10 вёдер, каждое объёмом в 10 литров. Алгоритмом выбирается ведро и доливается в него 1 литр. С вероятностью, заданной пользователем, каждый ход случайно выбирается ведро с водой (кроме полностью заполненных) и из него может вылиться один литр. При заполнении ведра --- оно убирается с игрового поля. Игровой цикл заканчивается при заполнении последнего ведра.
+
+\begin{figure}[!h]
+\centering
+\includegraphics[width=12cm]{scheme1.png}
+
+\smallskip
+{\small\itshape (продолжение на следующей странице)}
+\end{figure}
+
+\newpage
+
+\begin{figure}[!h]
+\centering
+{\small\itshape (продолжение схемы)}
+
+\smallskip
+\includegraphics[width=12cm]{scheme2.png}
+\end{figure}
+
+\end{document}
